@@ -21,4 +21,4 @@ BUENAS A TODOS LAS TAREAS SE REARTIRAN DEL SIGUIENTE MODO:
 ## Decimales:
 - Rocio: redondear un número hacia arriba, eliminar los decimales de un número, y resolver una ecuación de segundo grado con tres coeficientes.
 
-Recuerda que estas tareas son solo una guía y que puedes ajustarlas si lo necesitas. ¡Mucho ánimo con el proyecto!
+ ¡Mucho ánimo con el proyecto!
